@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+var nome = prompt("Nome do cliente:")
+
+var parafusos = parseInt(prompt("Qtd parafusos:"))
+var porcas = parseInt(prompt("Qtd porcas:"))
+var arruelas = parseInt(prompt("Qtd arruelas:"))
+
+var precoParafusos = 2
+var precoPorca = 1.5
+var precoArruela = 1
+
+var total = (parafusos*precoParafusos + porcas*precoPorca + arruelas*precoArruela)
+
+var desconto = (parafusos*precoParaf*0.2) + (porcas*precoPorca*0.1) + (arruelas*precoArruela*0.3)
+
+var pagar = total - desconto
+
+document.write("Cliente: " + nome + "<br>")
+document.write("Total: " + total + "<br>")
+document.write("Desconto: " + desconto + "<br>")
+document.write("Total a pagar: " + pagar)
+</script>
+</body>
+</html>

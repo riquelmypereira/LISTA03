@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+     var maior, meio, menor;
+
+     var a = parseInt(prompt("Digite o primeiro número:"));
+     var b = parseInt(prompt("Digite o segundo número:"));
+     var c = parseInt(prompt("Digite o terceiro número:"));
+
+
+      if (a < b){
+          if (a < c){
+           menor = a;
+            if (b < c){
+                meio = b;
+                maior = c;
+            }else{
+                meio = c;
+                maior = b;
+            }
+        }
+     }
+     document.write("ordem crescente:  " + maior + " " + meio + " " + menor );
+    
+    </script>
+    </body>
+</heard>

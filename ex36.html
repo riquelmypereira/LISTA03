@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+var total = 0
+
+for (var i=1; i<=3; i++){
+    var nome = prompt("Nome do corretor:")
+    var venda = parseFloat(prompt("Valor da venda:"))
+    var comissao
+
+    if (venda > 50000){
+        comissao = venda * 0.12
+    }else if (venda >= 30000){
+        comissao = venda * 0.095
+    }else{
+        comissao = venda * 0.07
+    }
+
+    total += venda
+
+    document.write(nome + " - Venda: " + venda + " Comissão: " + comissao + "<br>")
+}
+
+document.write("Total de vendas: " + total)
+</script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+var compra = parseFloat(prompt("Valor da compra:"))
+var pago = parseFloat(prompt("Valor pago:"))
+
+var troco = pago - compra
+
+var n100 = parseInt(troco / 100)
+troco = troco % 100
+
+var n10 = parseInt(troco / 10)
+troco = troco % 10
+
+var n1 = troco
+
+document.write("Troco: " + (pago-compra) + "<br>")
+document.write("Notas de 100: " + n100 + "<br>")
+document.write("Notas de 10: " + n10 + "<br>")
+document.write("Notas de 1: " + n1)
+</script>
+</body>
+</html>
